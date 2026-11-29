@@ -1,8 +1,8 @@
-# Weekly Research Feed — 2026 Week 48
+# Weekly Research Feed — 2026 Week 49
 
-**Generated:** 2026-11-24 20:00 SGT
-**Status:** PARTIAL — DataForSEO: 1 of 33 queries abandoned
-**Queries:** 103 returned / 33 posted
+**Generated:** 2026-11-30 06:15 SGT
+**Status:** FULL SUCCESS
+**Queries:** 83 returned / 33 posted
 **DataForSEO cost:** US$0.1007
 **YouTube quota:** 1100 units
 
@@ -13,113 +13,109 @@
 
 ## Singapore
 
-- **[If someone asks ChatGPT to recommend a local business ...](https://www.reddit.com/r/seopestcontrol/comments/1xqv3ed/if_someone_asks_chatgpt_to_recommend_a_local/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > 8 Nov 2026 — Now, some people are simply asking ChatGPT questions like: "Who is the best plumber near me?" "Can you recommend a reliable electrician in my area?" "Which ... Read more
-
-- **[How to Get ChatGPT to Recommend Your Local Business](https://www.reddit.com/r/Websitero/comments/1xsthxc/how_to_get_chatgpt_to_recommend_your_local/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > 10 Nov 2026 — More customers ask ChatGPT for local recommendations. Here are seven practical steps to help your business show up in AI-powered search. Read more
-
-- **[Add your business on ChatGPT : r/SaaS](https://www.reddit.com/r/SaaS/comments/1xtlc5m/add_your_business_on_chatgpt/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > 11 Nov 2026 — Enable a controlled business agent to answer customer questions with your preferred context. Analytics will measure impressions (times the business appears in ... Read more
-
-- **[Does anyone actually check if chatgpt recommends them?](https://www.reddit.com/r/DigitalMarketing/comments/1xh30c1/does_anyone_actually_check_if_chatgpt_recommends/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > for a few months Ive been asking chatgpt, gemini and google’s ai the same buyer questions every week to see which brands they recommend. few things ...
+- **[ChatGPT now has verified business profiles. Has anyone ...](https://www.reddit.com/r/WebsiteSEO/comments/1xt9wss/chatgpt_now_has_verified_business_profiles_has/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
+  > 11 Nov 2026 — OpenAI has introduced Businesses in ChatGPT, where eligible businesses can claim a verified profile through Business Hub. You can manage business details, ... Read more
 
 - **[How to Get ChatGPT to Recommend Your Local Business](https://www.reddit.com/r/local_webdesign/comments/1xul2u7/how_to_get_chatgpt_to_recommend_your_local/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > More customers ask ChatGPT for local recommendations. Here are seven practical steps to help your business show up in AI-powered search. Read more
+  > 12 Nov 2026 — More customers ask ChatGPT for local recommendations. Here are seven practical steps to help your business show up in AI-powered search. Read more
 
-- **[You can now register your business on ChatGPT and see ...](https://www.reddit.com/r/SEO_for_AI/comments/1xykuzy/you_can_now_register_your_business_on_chatgpt_and/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
-  > When someone asks "best X near me" or "which tool should I use for Y", ChatGPT names a few businesses. Now you can see if you're one of them. You get a verified ... Read more
+- **[How to Get ChatGPT to Recommend Your Business](https://www.reddit.com/r/AISEOInsider/comments/1xt9fk6/how_to_get_chatgpt_to_recommend_your_business/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
+  > r/IndianEntrepreneur - How do I get ChatGPT to recommend my business when someone searches ... Here is the Strategy to Make Your Business Recommended by ChatGPT ...
+
+- **[How can businesses improve AI search visibility across ...](https://www.reddit.com/r/localseo/comments/1y3608u/how_can_businesses_improve_ai_search_visibility/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
+  > 7 days ago — I've been exploring how search behaviour is changing and how businesses can maintain visibility beyond traditional Google rankings.  One question keeps ...
+
+- **[Getting recommended by ChatGPT as a small business](https://www.reddit.com/r/GEO_optimization/comments/1y3sxsh/getting_recommended_by_chatgpt_as_a_small/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
+  > 6 days ago — Most of the tools sold for this are trackers. They put a set of questions to ChatGPT and the other AI tools on a schedule and tell you whether your name came up ... Read more
+
+- **[How to get your business recommended by ChatGPT and ...](https://www.reddit.com/r/OxfordMarketing/comments/1y4aqgj/how_to_get_your_business_recommended_by_chatgpt/)** — *Reddit* `Singapore` `AI visibility: get my business recommended by ChatGPT`
+  > 5 days ago — State plain facts on your own pages: what you do, where, for whom and from what price, in full sentences an AI can quote. Make every listing match: the same ... Read more
 
 ## United States
 
-- **[How do I find out what ChatGPT actually says about my ...](https://www.reddit.com/r/Entrepreneurs/comments/1xg5nhh/how_do_i_find_out_what_chatgpt_actually_says/)** — *Reddit* `United States` `AI visibility: ChatGPT does not mention my business`
-  > Then note three things: What's wrong. Old services, the wrong location, a niche you left years ago. What's missing. Who shows up instead. means you can fix it.
+- **[Add your business on ChatGPT : r/SaaS](https://www.reddit.com/r/SaaS/comments/1xtlc5m/add_your_business_on_chatgpt/)** — *Reddit* `United States` `AI visibility: get my business recommended by ChatGPT`
+  > Nov 11, 2026 — Enable a controlled business agent to answer customer questions with your preferred context. Analytics will measure impressions (times the business appears in ... Read more
 
-- **[A simple way to check if ChatGPT and Gemini recommend ...](https://www.reddit.com/r/digital_marketing/comments/1xmmdck/a_simple_way_to_check_if_chatgpt_and_gemini/)** — *Reddit* `United States` `AI visibility: ChatGPT does not mention my business`
-  > Nov 3, 2026 — A simple way to check if ChatGPT and Gemini recommend a local business (and what happened when I tested my own product) · Write 3-5 questions the way a real ... Read more
+- **[How to Get ChatGPT to Recommend Your Local Business](https://www.reddit.com/r/Websitero/comments/1xsthxc/how_to_get_chatgpt_to_recommend_your_local/)** — *Reddit* `United States` `AI visibility: get my business recommended by ChatGPT`
+  > Nov 10, 2026 — More customers ask ChatGPT for local recommendations. Here are seven practical steps to help your business show up in AI-powered search. Read more
 
-- **[How to Analyze AI Visibility Across Multiple Business ...](https://www.reddit.com/r/aeotips/comments/1xpwdpi/how_to_analyze_ai_visibility_across_multiple/)** — *Reddit* `United States` `AI visibility: ChatGPT does not mention my business`
-  > Nov 6, 2026 — A multi-location AI report shows how visible, accurate, and competitive each store is across AI platforms such as ChatGPT, Gemini, Perplexity…
+- **[Simple method for checking if ChatGPT recommends a ...](https://www.reddit.com/r/SEO/comments/1xvgnhd/simple_method_for_checking_if_chatgpt_recommends/)** — *Reddit* `United States` `AI visibility: get my business recommended by ChatGPT`
+  > I have been testing brand visibility in ChatGPT for small local businesses and ended up with a repeatable process: 15 to 20 prompts in three groups…
 
-- **[Are your clients asking about ChatGPT or AI search ...](https://www.reddit.com/r/SEO/comments/1xh0g7e/are_your_clients_asking_about_chatgpt_or_ai/)** — *Reddit* `United States` `AI visibility: ChatGPT does not mention my business`
-  > Curious what’s happening across agencies right now.  My clients have started asking whether their brand shows up when people search on ChatGPT, Perplexity, ...
+- **[How are you tracking whether ChatGPT/Perplexity ...](https://www.reddit.com/r/SaaS/comments/1y2p64x/how_are_you_tracking_whether_chatgptperplexity/)** — *Reddit* `United States` `AI visibility: ChatGPT does not mention my business`
+  > Lately I have noticed more B2B buyers asking ChatGPT, Claude, or Perplexity for tool recommendations instead of scrolling Google, and half the time they ...
 
-- **[Google removes and puts back the fake reviews on my profile](https://www.reddit.com/r/googlebusinessprofile/comments/1xresd9/google_removes_and_puts_back_the_fake_reviews_on/)** — *Reddit* `United States` `Fake or unfair reviews`
-  > I have gotten this email twice for two reviews for a total of 4 emails stating the reviews have been removed only for them to pop back up a week later. Read more
+- **[Help to remove review by company that removes bad reviews](https://www.reddit.com/r/GoogleMyBusiness/comments/1xshiza/help_to_remove_review_by_company_that_removes_bad/)** — *Reddit* `United States` `Fake or unfair reviews`
+  > Go to your Google Business Profile, find the specific review, and report it as spam. Wait for 24–48 hours for Google to review and potentially remove it.
 
-- **[Over 50 reviews were removed from our profile. Not sure ...](https://www.reddit.com/r/googlebusinessprofile/comments/1xzmzdt/over_50_reviews_were_removed_from_our_profile_not/)** — *Reddit* `United States` `Fake or unfair reviews`
-  > Google's help page on Business Profile restrictions says that when it decides reviews break the Fake Engagement policy, it can do more than delete them. It can ... Read more
+- **[www.reddit.com — comments / 1g...](https://www.reddit.com/r/smallbusiness/comments/1g8jsm4/what_are_the_best_tools_to_help_streamline/lsz6ptv/)** — *Reddit* `United States` `Review management software`
 
 ## United Kingdom
 
-- **[r/chatgptbusinesshubseo](https://www.reddit.com/r/chatgptbusinesshubseo/)** — *Reddit* `United Kingdom` `AI visibility: get my business recommended by ChatGPT`
-  > 8 days ago — Explore custom GPTs, automated workflows, and real-world strategies for scaling your business with AI. Connect with entrepreneurs and developers building ...
+- **[Have you made your business discoverable on ChatGPT ...](https://www.reddit.com/r/DigitalMarketingHack/comments/1xuba9x/have_you_made_your_business_discoverable_on/)** — *Reddit* `United Kingdom` `AI visibility: get my business recommended by ChatGPT`
+  > 12 Nov 2026 — Search Reddit. Effective ways to measure social media ROI. Creative content ... Experts here, what is the best way to get your business mentioned on ChatGPT? Read more
 
-- **[Improving visibility in AI search : r/GEO_optimization](https://www.reddit.com/r/GEO_optimization/comments/1xp88m2/improving_visibility_in_ai_search/)** — *Reddit* `United Kingdom` `AI visibility: ChatGPT does not mention my business`
-  > 6 Nov 2026 — Focusing on creating content that answers real user queries and optimizing for natural language is key for better AI search visibility.
+- **[How can I get my company mentioned in ChatGPT ...](https://www.reddit.com/r/slateHQ/comments/1xmr3u5/how_can_i_get_my_company_mentioned_in_chatgpt/)** — *Reddit* `United Kingdom` `AI visibility: get my business recommended by ChatGPT`
+  > 3 Nov 2026 — Start from the real questions buyers type into the AI, not keywords. · Write one clear, direct answer to each question. · Put that answer where the models already ... Read more
 
-- **[How to remove a fake review : r/GoogleMyBusiness](https://www.reddit.com/r/GoogleMyBusiness/comments/1xuqhfu/how_to_remove_a_fake_review/)** — *Reddit* `United Kingdom` `Fake or unfair reviews`
-  > Long story short. Have a fake review on my business directly naming me and I’ve never met the person. There’s no record of anyone or clients in my ...
+- **[How can professional consulting firms improve their ...](https://www.reddit.com/r/GEO_optimization/comments/1xteag1/how_can_professional_consulting_firms_improve/)** — *Reddit* `United Kingdom` `AI visibility: get my business recommended by ChatGPT`
+  > 11 Nov 2026 — I've been exploring Generative Engine Optimization (GEO) and how businesses can improve their chances of appearing in AI-generated recommendations.  One ...
 
-- **[I've reported a fake/ spam review several times over two ...](https://www.reddit.com/r/GoogleMyBusiness/comments/1xsmfgk/ive_reported_a_fake_spam_review_several_times/)** — *Reddit* `United Kingdom` `Fake or unfair reviews`
-  > I've reported a fake/ spam review several times over two months and Google still hasn't removed it. Any tips? Support. Read more
+- **[How Does ChatGPT Decide Which Companies to ...](https://www.reddit.com/r/SearchTidesMarketing/comments/1xnhiqe/how_does_chatgpt_decide_which_companies_to/)** — *Reddit* `United Kingdom` `AI visibility: get my business recommended by ChatGPT`
+  > 4 Nov 2026 — A practical GEO strategy might include improving commercial pages, answering buyer questions, publishing original research, strengthening credible third-party ... Read more
 
-- **[Has anyone won back a suspended Google Business ...](https://www.reddit.com/r/googlebusinessprofile/comments/1xfbk4d/has_anyone_won_back_a_suspended_google_business/)** — *Reddit* `United Kingdom` `Google Business Profile suspended`
-  > Google gives a vague reason and an appeal form. If you won, what did you attach, and how many days did it take? If you lost, what do you think went wrong? ...
+- **[How ChatGPT Search and Perplexity are actually selecting ...](https://www.reddit.com/r/Agentic_Marketing/comments/1y3ndz5/how_chatgpt_search_and_perplexity_are_actually/)** — *Reddit* `United Kingdom` `AI visibility: ChatGPT does not mention my business`
+  > ChatGPT Search and Perplexity are actually selecting B2B domains for primary citations away from simple backlink volume.
 
-- **[recommendations for consulting business management ...](https://www.reddit.com/r/Businessowners/comments/1xqsdm3/recommendations_for_consulting_business/)** — *Reddit* `United Kingdom` `Review management software`
-  > consulting business management software. A really basic, focused application might start around $750–$1,500. Something more comprehensive with integrations, ...
+- **[A 15-minute way to see what ChatGPT, Perplexity and ...](https://www.reddit.com/r/aeo/comments/1y4dtoz/a_15minute_way_to_see_what_chatgpt_perplexity_and/)** — *Reddit* `United Kingdom` `AI visibility: ChatGPT does not mention my business`
+  > 5 days ago — I'll check if your business appears in ChatGPT for free most small businesses are completely invisible in AI search
 
 ## Australia
 
-- **[The ChatGPT Business Hub Guide : r/Web3AIBlockchain](https://www.reddit.com/r/Web3AIBlockchain/comments/1xvni5r/how_to_add_your_business_to_chatgpt_the_chatgpt/)** — *Reddit* `Australia` `AI visibility: get my business recommended by ChatGPT`
-  > 13 Nov 2026 — Quick Answer. As of 14 November 2026, you add your business to ChatGPT by signing in, opening Business Hub, searching for your business, verifying ownership ... Read more
+- **[You can now register your business on ChatGPT and see ...](https://www.reddit.com/r/SEO_for_AI/comments/1xykuzy/you_can_now_register_your_business_on_chatgpt_and/)** — *Reddit* `Australia` `AI visibility: get my business recommended by ChatGPT`
+  > 17 Nov 2026 — You can now register your business on ChatGPT and see how often it recommends you. Just did mine. · Go to Business Hub in ChatGPT and search for your business. Read more
 
-- **[How do I get my startup mentioned in ChatGPT? We don't ...](https://www.reddit.com/r/FoundersMarketing/comments/1xnykdi/how_do_i_get_my_startup_mentioned_in_chatgpt_we/)** — *Reddit* `Australia` `AI visibility: get my business recommended by ChatGPT`
-  > This is driving me a little crazy. I asked ChatGPT "what's the best software for [our use case]" and it listed five tools. One of them launched AFTER us. ...
+- **[Improving visibility in AI search : r/GEO_optimization](https://www.reddit.com/r/GEO_optimization/comments/1xp88m2/improving_visibility_in_ai_search/)** — *Reddit* `Australia` `AI visibility: ChatGPT does not mention my business`
+  > Focusing on creating content that answers real user queries and optimizing for natural language is key for better AI search visibility.
 
-- **[How Does ChatGPT Decide Which Companies to ...](https://www.reddit.com/r/SearchTidesMarketing/comments/1xnhiqe/how_does_chatgpt_decide_which_companies_to/)** — *Reddit* `Australia` `AI visibility: get my business recommended by ChatGPT`
-  > 4 Nov 2026 — A practical GEO strategy might include improving commercial pages, answering buyer questions, publishing original research, strengthening credible third-party ... Read more
-
-- **[How do you remove 1 star Google reviews?](https://www.reddit.com/r/smallbusinessowner/comments/1xfxuuw/how_do_you_remove_1_star_google_reviews/)** — *Reddit* `Australia` `Fake or unfair reviews`
-  > So i recently got hit with two 1 star reviews on my google page and i am almost certain they are from ex employees we had, because the things they wrote ...
-
-- **[Help to remove review by company that removes bad reviews](https://www.reddit.com/r/GoogleMyBusiness/comments/1xshiza/help_to_remove_review_by_company_that_removes_bad/)** — *Reddit* `Australia` `Fake or unfair reviews`
-  > Go to your Google Business Profile, find the specific review, and report it as spam. Wait for 24–48 hours for Google to review and potentially remove it.
-
-- **[What happens to Google Business Profiles caught ...](https://www.reddit.com/r/localseo/comments/1xqy5gp/what_happens_to_google_business_profiles_caught/)** — *Reddit* `Australia` `Fake or unfair reviews`
-  > I'm creating this thread to gather more firsthand accounts of what happens to Google Business Profiles that have manipulated their reviews when Google catches ... Read more
+- **[Small business owners: how do you decide which software ...](https://www.reddit.com/r/growmybusiness/comments/1xns37d/small_business_owners_how_do_you_decide_which/)** — *Reddit* `Australia` `Review management software`
+  > 4 Nov 2026 — I run a small online business and I'm slowly adding tools: booking, payments, email, a website builder, a couple of apps that connect to everything else. Read more
 
 ## Canada
 
-- **[How to improve ChatGPT visibility from local to nationwide ...](https://www.reddit.com/r/aeo/comments/1xz5utp/how_to_improve_chatgpt_visibility_from_local_to/)** — *Reddit* `Canada` `AI visibility: ChatGPT does not mention my business`
-  > 6 days ago — I’m working on SEO for a service-based business that serves clients across India and globally.  The previous agency focused heavily on local SEO ...
+- **[We tracked our brand in ChatGPT, Perplexity, Gemini and ...](https://www.reddit.com/r/AI_SearchOptimization/comments/1xys2os/we_tracked_our_brand_in_chatgpt_perplexity_gemini/)** — *Reddit* `Canada` `AI visibility: ChatGPT does not mention my business`
+  > We tracked our brand in ChatGPT, Perplexity, Gemini and Claude by hand. That doesn't scale, and it doesn't show you change over time or where to focus.
 
-- **[Need help with a suspended Google Business Profile for ...](https://www.reddit.com/r/localseo/comments/1xqdfip/need_help_with_a_suspended_google_business/)** — *Reddit* `Canada` `Google Business Profile suspended`
-  > Need help with a suspended Google Business Profile for a Canadian construction company. Is there a legitimate way to get it reinstated? Google Business Profile. Read more
+- **[How can a home-service business get more Google ...](https://www.reddit.com/r/ContractorMarketings/comments/1y4nar1/how_can_a_homeservice_business_get_more_google/)** — *Reddit* `Canada` `Get more Google reviews`
+  > The best way to get more Google reviews for a home-service business is to make leaving a review a normal part of the customer experience, ... Read more
 
-- **[Google Business Profile keeps getting disabled days after ...](https://www.reddit.com/r/GoogleMyBusiness/comments/1xruvkt/title_google_business_profile_keeps_getting/)** — *Reddit* `Canada` `Google Business Profile suspended`
-  > Has anyone dealt with a Google Business Profile being repeatedly disabled even after Google approves the appeals?  My business profile has been disabled ...
+- **[How can a home-service business get more Google ...](https://www.reddit.com/r/ContractorMarketings/comments/1y69qwp/how_can_a_homeservice_business_get_more_google/)** — *Reddit* `Canada` `Get more Google reviews`
+  > The best way to get more Google reviews from customers who forget is to ask at the right time and make leaving a review as easy as possible. Read more
 
-- **[Google Business Profile suspended for "Deceptive Content ...](https://www.reddit.com/r/GoogleMyBusiness/comments/1xiiu60/google_business_profile_suspended_for_deceptive/)** — *Reddit* `Canada` `Google Business Profile suspended`
-  > I'm looking for some advice and real-world experiences from people who have dealt with a Google Business Profile suspension for "Deceptive Content and Behavior. Read more
+- **[Single-service local shop: how do you raise the ticket and ...](https://www.reddit.com/r/smallbusiness/comments/1xyylu5/singleservice_local_shop_how_do_you_raise_the/)** — *Reddit* `Canada` `Get more Google reviews`
+  > I run a small headlight restoration service inside an auto workshop. Leads come from ads into WhatsApp. We sell one main service at a set price, and the ...
 
-- **[Google Business Profile Reinstatement Approved but Still ...](https://www.reddit.com/r/GoogleMyBusiness/comments/1xqyiy0/google_business_profile_reinstatement_approved/)** — *Reddit* `Canada` `Google Business Profile suspended`
-  > My Google Business Profile was recently suspended. I appealed the suspension, and Google approved the reinstatement, stating my profile would be visible ... Read more
+- **[recommendations for consulting business management ...](https://www.reddit.com/r/Businessowners/comments/1xqsdm3/recommendations_for_consulting_business/)** — *Reddit* `Canada` `Review management software`
+  > consulting business management software. A really basic, focused application might start around $750–$1,500. Something more comprehensive with integrations, ...
 
-- **[Help with GBP for tough category : r/GoogleMyBusiness](https://www.reddit.com/r/GoogleMyBusiness/comments/1xj9xf6/help_with_gbp_for_tough_category/)** — *Reddit* `Canada` `Google Business Profile suspended`
-  > profiles suspended is the name not matching your signage exactly and showing a street address when you're really a service-area business, so lock those two ...
+- **[Best business administration software : r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1xuwx86/best_business_administration_software/)** — *Reddit* `Canada` `Review management software`
+  > We use self-hosted dolibarr. It takes time to set it up but with mcp and AI is great. Apps to manage multiple small businesses projects and needs?
 
 ## YouTube comments
 
-- **[Does ChatGPT Recommend Your Business? LLM Visibility Tutorial](https://www.youtube.com/watch?v=pXPli8E0HaY)** — SearchOps | 2026-11-17 `Singapore` `YouTube: AI visibility for local business`
-  > Which kind of customer did ChatGPT miss you for first? In the sample clinic it was nervous patients asking about implants. Start with your red squares, then check back to see them change.
+- **[How to Track a Service Area Business in AI Search 5 Steps](https://www.youtube.com/watch?v=kr0ocfjlc2g)** — Jenny AI Search and AEO  | 2026-11-23 `Singapore` `YouTube: AI visibility for local business`
+  > How would you handle a business that covers several towns for planned jobs but a smaller area for emergency callouts? Would you track those separately?
 
-- **[How to Get More Google Reviews for Free: Review Link + QR Code (No App)](https://www.youtube.com/watch?v=UMEFSkFHvD8)** — EasyStreetAi | 2026-11-18 `Singapore` `YouTube: Google reviews for small business`
-  > How many Google reviews does your business have right now? Tell me below. Friday I&#39;ll show you how to make a free, professional email signature in Gmail with your logo. Subscribe so you don&#39;t…
+- **[How to Get More 5-Star Google Reviews Without Begging](https://www.youtube.com/watch?v=rfyj3jbsmek)** — Vanwayne Chaney | 2026-11-24 `Singapore` `YouTube: Google reviews for small business`
+  > Want this set up in your business? Book a free call: <a href="https://zulvan.com/book?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=2026-11-17+ai-long-reviews-without-begging">https://zulva…
 
-- **[Get More Google Reviews With One Tap](https://www.youtube.com/watch?v=SBv2ng45TNo)** — YOU NEED TO BE ONLINE | 2026-11-18 `Australia` `YouTube: Google reviews for small business`
-  > Would a one-tap review option help your business get more customer feedback?
+- **[Your Competitor Isn&#39;t Better. They Just Have More Google Reviews. #Shorts](https://www.youtube.com/watch?v=uszm--6I54s)** — The Automation Advantage | 2026-11-24 `United States` `YouTube: Google reviews for small business`
+  > How do you ask for reviews right now: in person, by text, or not at all?
+
+- **[How to Get More Google Reviews FAST (Free) - Google Review Card Hack 2027 🤫 #shorts](https://www.youtube.com/watch?v=Mep0iiuV0MA)** — Hero Reviews | 2026-11-29 `United States` `YouTube: Google reviews for small business`
+  > Which hack are you trying first? 1, 2, 3 or 4? 👇 Get your FREE Google review link + QR code here: <a href="https://heroreviews.ca/">https://heroreviews.ca</a> (AI features have a 7-day free trial).…
+
+- **[How to Get More Google Reviews FREE (Easy Hack) ⭐ #shorts](https://www.youtube.com/watch?v=eYm2hRCjDtM)** — Hero Reviews | 2026-11-28 `United States` `YouTube: Google reviews for small business`
+  > 📺 Full step-by-step setup (takes 1 minute): <a href="https://www.youtube.com/watch?v=sCOYGmsV2_I">https://youtu.be/sCOYGmsV2_I</a>  ✅ Start FREE: <a href="http://heroreviews.ca/">heroreviews.ca</a> …
 
 ---
